@@ -1,0 +1,36 @@
+{
+  "accuracy": 1.0,
+  "features": [
+    "Penghasilan",
+    "Pendidikan",
+    "Dinding",
+    "Lantai",
+    "Atap",
+    "Listrik",
+    "Luas_lantai_rumah",
+    "Air_Minum",
+    "Makanan",
+    "Kesehatan",
+    "Pakaian"
+  ],
+  "feature_importance": {
+    "Penghasilan": 0.41881031391031937,
+    "Pendidikan": 0.08169031670514482,
+    "Dinding": 0.030240872058184765,
+    "Lantai": 0.016284836158233253,
+    "Atap": 0.024246472777182667,
+    "Listrik": 0.02102171237808202,
+    "Luas_lantai_rumah": 0.1127827280919226,
+    "Air_Minum": 0.02484025035321802,
+    "Makanan": 0.15149572569708852,
+    "Kesehatan": 0.074895782967055,
+    "Pakaian": 0.04369098890356904
+  },
+  "training_samples": 24,
+  "test_samples": 6,
+  "classes": [
+    "Miskin",
+    "Tidak Miskin"
+  ],
+  "model_path": "C:\\xampp\\htdocs\\projek-skripsi\\python-ml\\createModel\\poverty_model_excel.pkl"
+}

@@ -1,0 +1,144 @@
+{
+  "fold_results": [
+    {
+      "Fold": 1,
+      "Train_Size": 22,
+      "Test_Size": 16,
+      "Accuracy": 0.875,
+      "Precision": 0.8977272727272727,
+      "Recall": 0.875,
+      "F1-score": 0.8708333333333333
+    },
+    {
+      "Fold": 2,
+      "Train_Size": 22,
+      "Test_Size": 16,
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-score": 1.0
+    },
+    {
+      "Fold": 3,
+      "Train_Size": 22,
+      "Test_Size": 16,
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-score": 1.0
+    },
+    {
+      "Fold": 4,
+      "Train_Size": 22,
+      "Test_Size": 16,
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-score": 1.0
+    },
+    {
+      "Fold": 5,
+      "Train_Size": 22,
+      "Test_Size": 16,
+      "Accuracy": 0.875,
+      "Precision": 0.9027777777777778,
+      "Recall": 0.875,
+      "F1-score": 0.8750000000000001
+    }
+  ],
+  "results_table": {
+    "Fold": {
+      "0": 1.0,
+      "1": 2.0,
+      "2": 3.0,
+      "3": 4.0,
+      "4": 5.0,
+      "Mean": 3.0,
+      "Std": 1.4142135623730951
+    },
+    "Train_Size": {
+      "0": 22.0,
+      "1": 22.0,
+      "2": 22.0,
+      "3": 22.0,
+      "4": 22.0,
+      "Mean": 22.0,
+      "Std": 0.0
+    },
+    "Test_Size": {
+      "0": 16.0,
+      "1": 16.0,
+      "2": 16.0,
+      "3": 16.0,
+      "4": 16.0,
+      "Mean": 16.0,
+      "Std": 0.0
+    },
+    "Accuracy": {
+      "0": 0.875,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.875,
+      "Mean": 0.95,
+      "Std": 0.06123724356957946
+    },
+    "Precision": {
+      "0": 0.8977272727272727,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.9027777777777778,
+      "Mean": 0.96010101010101,
+      "Std": 0.04889217578065089
+    },
+    "Recall": {
+      "0": 0.875,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.875,
+      "Mean": 0.95,
+      "Std": 0.06123724356957946
+    },
+    "F1-score": {
+      "0": 0.8708333333333333,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.8750000000000001,
+      "Mean": 0.9491666666666667,
+      "Std": 0.06227180564089797
+    }
+  },
+  "cv_mean_accuracy": 0.95,
+  "cv_std_accuracy": 0.06123724356957946,
+  "test_size": 0.4,
+  "n_splits": 5,
+  "total_samples": 38,
+  "features": [
+    "Penghasilan",
+    "Pendidikan",
+    "Dinding",
+    "Lantai",
+    "Atap",
+    "Listrik",
+    "Luas_lantai_rumah",
+    "Air_Minum",
+    "Makanan",
+    "Kesehatan",
+    "Pakaian"
+  ],
+  "model_path": "C:\\xampp\\htdocs\\projek-skripsi\\python-ml\\createModel\\poverty_model_cv.pkl",
+  "debug_info": {
+    "all_accuracies": [
+      0.875,
+      1.0,
+      1.0,
+      1.0,
+      0.875
+    ],
+    "calculated_mean": 0.95,
+    "calculated_std": 0.06123724356957945
+  }
+}
